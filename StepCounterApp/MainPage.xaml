@@ -1,13 +1,50 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="StepCounterApp.MainPage">
+             x:Class="StepCounterApp.MainPage"
+             Title="Step Counter">
     
-    <VerticalStackLayout Padding="30">
-        <Label x:Name="StepCountLabel"
-               Text="Steps: 0"
-               FontSize="32"
-               HorizontalOptions="Center" />
-    </VerticalStackLayout>
+    <Grid Padding="30" RowDefinitions="*,Auto,Auto,Auto,*">
+        
+        <!-- Step Count Display -->
+        <VerticalStackLayout Grid.Row="1" Spacing="20" HorizontalOptions="Center">
+            <Label Text="Daily Steps" 
+                   FontSize="18" 
+                   HorizontalOptions="Center"
+                   TextColor="{DynamicResource Primary}" />
+            
+            <Label x:Name="StepCountLabel"
+                   Text="Steps: 0"
+                   FontSize="48"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="{DynamicResource Primary}" />
+        </VerticalStackLayout>
+        
+        <!-- Status Info -->
+        <Label x:Name="StatusLabel"
+               Grid.Row="2"
+               Text="Initializing..."
+               FontSize="14"
+               HorizontalOptions="Center"
+               TextColor="{DynamicResource Gray600}"
+               Margin="0,20,0,0" />
+        
+        <!-- Instructions -->
+        <VerticalStackLayout Grid.Row="3" Spacing="10" Margin="0,20,0,0">
+            <Label Text="On emulator: Steps will increment automatically for demo" 
+                   FontSize="14" 
+                   HorizontalOptions="Center"
+                   TextColor="{DynamicResource Gray500}"
+                   HorizontalTextAlignment="Center" />
+            
+            <Label Text="On real device: Start walking to see your steps!" 
+                   FontSize="14" 
+                   HorizontalOptions="Center"
+                   TextColor="{DynamicResource Gray500}"
+                   HorizontalTextAlignment="Center" />
+        </VerticalStackLayout>
+        
+    </Grid>
 
 </ContentPage>
