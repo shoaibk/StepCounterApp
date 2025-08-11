@@ -12,7 +12,7 @@
         The Mac App Store will NOT accept apps with ONLY maccatalyst-arm64 indicated;
         either BOTH runtimes must be indicated or ONLY macatalyst-x64. -->
         <!-- For example: <RuntimeIdentifiers>maccatalyst-x64;maccatalyst-arm64</RuntimeIdentifiers> -->
-
+        
         <OutputType>Exe</OutputType>
         <RootNamespace>StepCounterApp</RootNamespace>
         <UseMaui>true</UseMaui>
@@ -24,7 +24,7 @@
         <ApplicationTitle>StepCounterApp</ApplicationTitle>
 
         <!-- App Identifier -->
-        <ApplicationId>com.companyname.stepcounterapp</ApplicationId>
+        <ApplicationId>com.chin0088.stepcounterapp</ApplicationId>
 
         <!-- Versions -->
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
