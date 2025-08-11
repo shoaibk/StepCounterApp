@@ -17,7 +17,6 @@ public class MainActivity : MauiAppCompatActivity, ISensorEventListener
 {
     SensorManager? sensorManager;
     Sensor? stepSensor;
-    static int stepCount = 0;
 
     protected override void OnCreate(Bundle? savedInstanceState)
     {
@@ -29,7 +28,7 @@ public class MainActivity : MauiAppCompatActivity, ISensorEventListener
         {
             if (CheckSelfPermission(Android.Manifest.Permission.ActivityRecognition) != Permission.Granted)
             {
-                RequestPermissions(new string[] { Android.Manifest.Permission.ActivityRecognition }, -1);
+                RequestPermissions(new string[] { Android.Manifest.Permission.ActivityRecognition }, 1001);
             }
         }
     }
@@ -56,6 +55,39 @@ public class MainActivity : MauiAppCompatActivity, ISensorEventListener
             {
                 MessagingCenter.Send<object, int>(this, "StepUpdated", stepCount);
             });
+        }
+    }
+
+    public override void OnRequestPermissionsResult(int requestCode, string[] permissions, [GeneratedEnum] Permission[] grantResults)
+    {
+        base.OnRequestPermissionsResult(requestCode, permissions, grantResults);
+        
+        if (requestCode == 1001)
+        {
+            if (grantResults.Length > 0 && grantResults[0] == Permission.Granted)
+            {
+                // Permission granted, sensor should work
+            }
+            else
+            {
+                // Permission denied
+                MainThread.BeginInvokeOnMainThread(async () =>
+                {
+                    try
+                    {
+                        var mainPage = Microsoft.Maui.Controls.Application.Current?.MainPage;
+                        if (mainPage != null)
+                        {
+                            await mainPage.DisplayAlert("Permission Required", 
+                                "Activity recognition permission is required to count steps.", "OK");
+                        }
+                    }
+                    catch
+                    {
+                        // Ignore if we can't show the alert
+                    }
+                });
+            }
         }
     }
 
