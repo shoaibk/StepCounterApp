@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using StepCounterApp.Services;
 
 namespace StepCounterApp;
 
@@ -18,7 +19,7 @@ public static class MauiProgram
 #if DEBUG
         builder.Logging.AddDebug();
 #endif
-
+        builder.Services.AddSingleton<IStepCounterService, Platforms.iOS.Services.IOStepCounterService>();
         return builder.Build();
     }
 }

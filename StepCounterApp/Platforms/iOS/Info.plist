@@ -28,8 +28,12 @@
 	</array>
 	<key>XSAppIconAssets</key>
 	<string>Assets.xcassets/appicon.appiconset</string>
-	<key>NSMotionUsageDescriptions</key>
-	<string>This app uses motion data to count your steps.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>This app needs access to motion and fitness data to count your steps accurately.</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.lee00866.stepcounterapp</string>
+	<key>CFBundleDisplayName</key>
+	<string>Step Counter</string>
 
 </dict>
 </plist>

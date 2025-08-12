@@ -24,7 +24,7 @@
         <ApplicationTitle>StepCounterApp</ApplicationTitle>
 
         <!-- App Identifier -->
-        <ApplicationId>com.companyname.stepcounterapp</ApplicationId>
+        <ApplicationId>com.lee00866.stepcounterapp</ApplicationId>
 
         <!-- Versions -->
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
