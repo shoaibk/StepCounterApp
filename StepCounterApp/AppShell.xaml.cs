@@ -1,4 +1,6 @@
-﻿namespace StepCounterApp;
+﻿using StepCounterApp.Services;
+
+namespace StepCounterApp;
 
 public partial class AppShell : Shell
 {
