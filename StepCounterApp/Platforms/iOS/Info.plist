@@ -30,6 +30,7 @@
 	<string>Assets.xcassets/appicon.appiconset</string>
 	<key>NSMotionUsageDescriptions</key>
 	<string>This app uses motion data to count your steps.</string>
-
+	<key>CFBundleIdentifier</key>
+	<string>com.anitajoseph.stepcounter</string>
 </dict>
 </plist>
