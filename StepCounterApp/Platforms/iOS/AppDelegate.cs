@@ -14,7 +14,7 @@ public class AppDelegate : MauiUIApplicationDelegate
     protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();
     public override bool FinishedLaunching(UIApplication application, NSDictionary launchOptions)
     {
-        var pedometer = new CMPedometer();
+        pedometer = new CMPedometer();
 
         if (CMPedometer.IsStepCountingAvailable)
         {
