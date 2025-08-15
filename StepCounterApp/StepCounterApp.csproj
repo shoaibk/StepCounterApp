@@ -18,13 +18,13 @@
         <UseMaui>true</UseMaui>
         <SingleProject>true</SingleProject>
         <ImplicitUsings>enable</ImplicitUsings>
-        <Nullable>enable</Nullable>
+        <Nullable>enable</Nullable>     
 
         <!-- Display name -->
         <ApplicationTitle>StepCounterApp</ApplicationTitle>
 
         <!-- App Identifier -->
-        <ApplicationId>com.companyname.stepcounterapp</ApplicationId>
+        <ApplicationId>com.hyde0038.StepCounterApp</ApplicationId>
 
         <!-- Versions -->
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
